@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Student Registration</title>
+  <link rel="stylesheet" href="Css/StudentRegistration.css" />
+</head>
+<body>
+  <div class="form-container">
+    <h2>Student Registration Form</h2>
+    <form id="registrationForm" novalidate>
+      <label for="name">Full Name:</label>
+      <input type="text" id="name" />
+      <span class="error" id="nameError"></span>
+
+      <label for="email">Email:</label>
+      <input type="email" id="email" />
+      <span class="error" id="emailError"></span>
+
+      <label for="phone">Mobile Number:</label>
+      <input type="tel" id="phone" />
+      <span class="error" id="phoneError"></span>
+
+      <label for="course">Course:</label>
+      <select id="course">
+        <option value="">Select</option>
+        <option value="Web Development">Web Development</option>
+        <option value="Data Science">Data Science</option>
+        <option value="UI/UX Design">UI/UX Design</option>
+      </select>
+      <span class="error" id="courseError"></span>
+
+      <label for="dob">Date of Birth:</label>
+      <input type="date" id="dob" />
+      <span class="error" id="dobError"></span>
+
+      <button type="submit">Register</button>
+      <p id="successMessage" class="success hidden">🎉 Registration successful!</p>
+    </form>
+  </div>
+
+  <script src="Js/StudentRegisrtation.js"></script>
+</body>
+</html>
